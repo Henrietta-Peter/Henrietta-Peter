@@ -20,12 +20,19 @@ I'm currently developing my skills in SaaS customer support, CRM systems, e-comm
 
 ### 🛠️ Tools & Platforms
 
-- Zendesk
-- Freshdesk
-- HubSpot CRM
-- Intercom
-- Tidio
-- Shopify
+I have hands-on practice with the following customer support, CRM and e-commerce platforms:
+
+Zendesk – Customer support ticket management.
+
+Freshdesk – Customer service and ticket management.
+
+HubSpot CRM – Contact management and customer relationship tracking.
+
+Intercom – Customer messaging and support communication.
+
+Tidio – Live chat and customer engagement.
+
+Shopify – E-commerce store management and customer order support.
 
 ### 📂 Portfolio Projects
 
